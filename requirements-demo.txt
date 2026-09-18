@@ -1,0 +1,5 @@
+# CPU-only demos and tests. No model weights or dataset downloads.
+numpy>=1.26,<3
+Pillow>=10.4,<13
+requests>=2.32,<3
+tqdm>=4.66,<5
