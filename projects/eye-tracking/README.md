@@ -99,7 +99,7 @@ cmake --build build --config Release
 ctest --test-dir build -C Release --output-on-failure
 ```
 
-本次已实际使用 MinGW g++ 完成编译与运行；CMake 配置随仓库提供，未在当前环境执行。行为测试验证独立状态、线程复用、异常后恢复、重复/错配时间戳拒绝及标定标签。此 C++ 示例不依赖 OpenCV 或 MediaPipe，也不包含瞳孔检测实现。
+本地已使用 MinGW g++ 完成编译与运行，GitHub Actions 的 Ubuntu 环境也已通过 CMake 构建与 CTest。行为测试验证独立状态、线程复用、异常后恢复、重复/错配时间戳拒绝及标定标签。此 C++ 示例不依赖 OpenCV 或 MediaPipe，也不包含瞳孔检测实现。
 
 生产级线程安全还需在目标平台运行 ThreadSanitizer 或等价工具；这里未给出此类验证结果。
 

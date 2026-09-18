@@ -75,7 +75,7 @@ def main():
             d.ellipse((x + 193, 410, x + 321, 534), fill="#456671")
             d.ellipse((x + 222, 432, x + 282, 492), fill="#132131")
             for px, py in [(232, 450), (274, 446)]:
-                d.ellipse((px - 6, py - 6, px + 6, py + 6), fill="#faf5dd")
+                d.ellipse((x + px - 6, py - 6, x + px + 6, py + 6), fill="#faf5dd")
             d.line((x + 251, 428, x + 251, 502), fill=colors[i], width=2)
             d.line((x + 212, 467, x + 289, 467), fill=colors[i], width=2)
     d.text(
