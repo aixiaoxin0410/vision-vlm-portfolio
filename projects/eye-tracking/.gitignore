@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-*.exe
-/test_reference
-/build/
-# Superseded local preview; the published diagram is eye_tracking_demo.png.
-/assets/synthetic_eye_tracking.png

@@ -23,3 +23,11 @@ outputs/
 *.exe
 *.log
 *.zip
+
+# Local pre-split copies are retained outside this navigation repository's index.
+/projects/
+/scripts/
+/.github/
+/tests/
+/requirements-demo.txt
+/docs/PROJECT_NOTES.md
